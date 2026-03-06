@@ -75,7 +75,7 @@ public class Exercicio03 {
 
 
 
-Exercicío 4
+Exercício 4
 
 import Java.util.Scanner;
 import Java.text.DecimalFormat;
